@@ -1,38 +1,29 @@
-# Hi, I'm Rafael 👋
+Hi, I'm Rafael 👋
 
-I'm a Computer Science student with a focus on backend development, automation, and AI-driven systems. I enjoy building tools that solve real problems — from data pipelines and file monitoring systems to AI-powered automation workflows.
+I'm a Computer Science student at the University of Central Florida, and I'm looking for software engineering internships. I like building things that are actually useful, and every so often things that are just fun.
 
----
+Most of what I do lives in the projects below.
 
-## 🛠️ Technologies & Tools
+What I'm building
 
-**Languages**
-Python · JavaScript · Java · C · SQL · HTML · Bash
+MainQuest
+A gamified day planner that turns your spoken plans into a game worth finishing. Built in React and TypeScript, running on web, PWA, iOS, and Android from a single codebase. You speak your day, it becomes your tasks, and finishing real tasks is what moves the game forward.
 
-**Tools & Platforms**
-Git · Linux · VS Code · n8n · OpenAI API
+Doors AI
+An early-stage prototype of a cybersecurity tool. It's an ML threat detection dashboard that watches logins, files, and running processes from one place. The name is the whole idea: you decide what you let in and out of your device.
 
-**Practices**
-Agile · Scrum · REST APIs · Automation Engineering
+Email Automation Workflow
+An n8n pipeline that classifies incoming email with an LLM and routes it automatically based on confidence.
 
----
+What I work with
 
-## 🔭 What I'm Working On
+Languages: Python, JavaScript, TypeScript, Java, C, SQL
+Frontend: React, TanStack Start
+Backend and data: Node.js, Flask, Supabase, pandas, scikit-learn
+Tools: Git, Linux, Bash, Capacitor
 
-Building an AI-native threat detection system that predicts and identifies anomalous behavior proactively — starting from the ground up with log analysis and file integrity monitoring as its core components.
+A little more about me
 
----
+I speak English, Spanish, and Portuguese. Outside of code I'm usually into fragrances, fashion, Marvel, and building lightsaber props.
 
-## 🌱 Currently Learning
-
-- Expanding my Linux and systems programming knowledge
-- Exploring cloud infrastructure and deployment
-- Deepening my understanding of AI/ML integration in backend systems
-
----
-
-## 💬 Languages
-
-🇺🇸 English — Native
-🇪🇸 Spanish — Bilingual
-🇧🇷 Portuguese — Bilingual
+Reach me: rkinzkowski@gmail.com or on LinkedIn
