@@ -24,6 +24,6 @@ Tools: Git, Linux, Bash, Capacitor
 
 A little more about me
 
-I speak English, Spanish, and Portuguese. Outside of code I'm usually into fragrances, fashion, Marvel, and building lightsaber props.
+I speak English, Spanish, and Portuguese. Outside of code I'm usually into sports, weightlifting, gaming, and exploring the world.
 
 Reach me: rkinzkowski@gmail.com or on LinkedIn
